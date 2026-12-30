@@ -1,0 +1,5 @@
+{
+  "name": "claude-desk-mod-vsc-working-dir-link",
+  "owner": { "name": "neoxnitro" },
+  "plugins": [{ "name": "ouvrir-vscode", "source": "./", "description": "Ouvre le dossier de travail de la session dans VS Code" }]
+}
